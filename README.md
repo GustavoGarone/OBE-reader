@@ -26,7 +26,7 @@ echo "use nix" >> .envrc
 ## 🚀 Como usar
 
 Coloque todas as provas em: `data/00--raw/...` e execute
-`flatten_unzip.py data/00--raw/ data/01--cleaned/10--start/` para auxiliar na
+`python flatten_unzip.py data/00--raw/ data/01--cleaned/10--start/` para auxiliar na
 organização das pastas.
 
 Execute os notebooks na ordem:
